@@ -1,0 +1,79 @@
+SOURCE: Gong
+TYPE: Discovery Call
+DATE: 2026-04-08
+DURATION: 47 minutes
+ACCOUNT: Morrison & Partners LLP (180 attorneys)
+PARTICIPANTS:
+  - Laurel: Sarah Chen (AE), Marcus Diaz (SE)
+  - Customer: Jennifer Wu (COO, Morrison & Partners LLP - 180 attorneys)
+  - Customer: David Park (Director of Finance, Morrison & Partners)
+ACCOUNT_STAGE: Discovery
+ARR_BAND: $200K-$500K potential
+
+---
+
+[00:01] Sarah Chen: Thanks for making time today, Jennifer and David. I'd love to start by understanding what prompted you to take this conversation. What's going on with timekeeping at Morrison right now?
+
+[00:18] Jennifer Wu: Sure. So we've been on Aderant for years, and the timekeeping situation has just become untenable. Our partners are constantly behind on their time. We're seeing realization rates drop, especially in our litigation practice. And honestly, the younger associates hate it. We had two associates leave last year who specifically cited "I spend my weekends reconstructing time" in their exit interviews. That got attention.
+
+[01:04] Sarah Chen: That's a story we hear a lot. David, from a finance perspective, what does this look like?
+
+[01:11] David Park: It's painful. We close the month and we're still chasing time three weeks later. By the time it's billed, write-downs are baked in because clients won't accept a bill for work done 60 days ago at full rate. I'd estimate we're leaking somewhere between 4 and 7 percent of revenue. On our book that's seven figures.
+
+[01:38] Sarah Chen: Got it. And just to level-set — when you say partners are behind, are you talking days behind or weeks?
+
+[01:46] Jennifer Wu: Weeks. Some are months. We have one rainmaker who is famous for entering six months of time over a weekend in December.
+
+[01:56] Marcus Diaz: That's actually a perfect case for what Laurel does. Can I share my screen and show you how the capture works?
+
+[02:04] Jennifer Wu: Please.
+
+[02:08] Marcus Diaz: Okay, so this is the Laurel desktop assistant. It runs quietly in the background and watches the applications you've authorized — typically Outlook, Word, your DMS, Teams or Zoom, your browser if you opt in. Every interaction gets logged locally as an activity. At the end of the day, our AI clusters those activities into time entries...
+
+[03:22] Jennifer Wu: Hold on. I have to stop you there. Our partners are going to hear "watches your applications" and lose their minds. We had a near-revolt over a different monitoring tool two years ago. How do you handle that?
+
+[03:38] Marcus Diaz: Totally fair concern, and honestly it's the number-one objection we hear. A few things. One, the timekeeper is the only person who can see their own activity stream. Not IT, not management, not us. Two, you choose which apps and URLs are tracked — if a partner doesn't want their browser tracked, it doesn't get tracked. Three, the AI models are trained only on your firm's data. Nothing leaves your tenancy. And four, we offer BYOK so you hold the encryption keys.
+
+[04:25] Jennifer Wu: That's better than I expected. But the optics are still going to be tricky. I want to come back to that.
+
+[04:33] Sarah Chen: Definitely. Let's keep going and circle back. Marcus, show them the narrative piece.
+
+[04:40] Marcus Diaz: So here's what comes out the other side. These are AI-generated billing narratives, in the firm's voice. So if Morrison has a style — "Reviewed and revised correspondence regarding..." versus "Drafted email re:..." — it learns that and matches. And the narratives are written to be ethics-compliant. No block billing, no vague "attention to file."
+
+[05:18] David Park: That's interesting. Our biggest write-down driver right now is actually narrative quality. Clients reject vague entries. We have a billing committee that rewrites maybe 15% of narratives before they go out. If your AI can land those at, what, 90% acceptance?
+
+[05:42] Marcus Diaz: Our benchmark across the customer base is 92% partner-accepted on first draft. But it varies — firms with strong style guides get to 95+. Firms without one, we help build one as part of onboarding.
+
+[06:01] David Park: Okay. Now I have a harder question. We have very specific client billing guidelines. Like, our top three clients each have a 40-page Outside Counsel Guidelines document. Different timekeeper formats. Different acceptable phrases. Can your system handle that?
+
+[06:24] Marcus Diaz: Yes, but I want to be honest about what "handle" means. We can encode client-specific narrative rules and have the AI apply them at entry generation. We currently support around 200 OCG rule types. Where it gets harder is when guidelines conflict across matters — same client, two matters, slightly different rules. The system asks the timekeeper to confirm.
+
+[06:58] David Park: That's actually how we'd want it to work. Honest answer, appreciate it.
+
+[07:05] Jennifer Wu: Sarah, this is where I want to push. We looked at three of your competitors. Two of them said "yes, handles everything." When everyone says yes I get suspicious. The one thing that would make or break this for me is the Aderant integration. We're on 3E. If your sync breaks our 3E we have a catastrophe.
+
+[07:32] Sarah Chen: Completely fair. Bidirectional sync with 3E is one of our oldest integrations. I'll send you the technical doc. Two things to flag: full bidirectional, including matter and client master, works in real time. The piece that doesn't work in real time is custom UDF fields — those sync nightly. About 30% of 3E customers care about that, the rest don't.
+
+[08:15] Jennifer Wu: We have custom UDFs. Mark that as a concern.
+
+[08:22] David Park: Yeah, we use UDFs for practice group attribution. Nightly is not ideal.
+
+[08:30] Marcus Diaz: I'll bring that back to product. Real talk — I've heard this from three accounts this quarter. It's on the roadmap but I can't promise a date.
+
+[continues for ~40 more minutes covering pricing, security review, IT approval, partner adoption strategy, pilot scope]
+
+[42:18] Jennifer Wu: One more thing before we wrap. I want to understand the analytics piece. The realization, capacity planning side. Because honestly, that's what gets the management committee excited. Time capture is the cost of entry — the work intelligence is the upside.
+
+[42:48] Sarah Chen: This is my favorite topic. Let me show you the partner dashboard...
+
+[44:30] Jennifer Wu: This is good. The thing I'd want to see is heat-mapping across practice groups — where are we under-leveraging associates? Where are partners doing work that should be delegated down? Do you have that?
+
+[44:52] Marcus Diaz: We have the data. The view you're describing exists in a basic form but I'll be candid — it's not as polished as the timekeeping side. Our analytics roadmap for this year is heavy. If that's a must-have for kickoff we should talk timing.
+
+[45:20] Jennifer Wu: It's a "in six months from go-live" must-have, not day one. Day one is just capturing the damn time.
+
+[45:31] Sarah Chen: Perfect. Let's set up the security review and a partner-pilot scoping conversation for next week.
+
+[46:50] Jennifer Wu: Sounds good. Send me the materials.
+
+---END---

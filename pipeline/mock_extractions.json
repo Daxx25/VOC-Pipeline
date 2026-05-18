@@ -1,0 +1,983 @@
+{
+  "gon_813ef3022929": {
+    "conversation_summary": "Discovery call with Morrison & Partners (180-attorney firm on Aderant/3E). Strong pain on partner time-entry delays driving realization loss; concerns about activity-capture optics, 3E UDF sync limitations, and depth of work intelligence analytics. Genuine buyer intent with specific objections to address.",
+    "overall_sentiment": "mixed",
+    "themes": [
+      {
+        "theme_id": "partner-time-entry-backlog",
+        "theme_label": "Partner time-entry backlog driving realization loss",
+        "product_area": "Work Capture",
+        "sentiment": "negative",
+        "severity": "high",
+        "confidence": 0.95,
+        "emerging_signal": false,
+        "evidence_quote": "We close the month and we're still chasing time three weeks later. By the time it's billed, write-downs are baked in because clients won't accept a bill for work done 60 days ago at full rate. I'd estimate we're leaking somewhere between 4 and 7 percent of revenue.",
+        "speaker_role": "Director of Finance",
+        "reasoning": "Quantified revenue leakage tied to delayed time entry; classic Laurel buying trigger."
+      },
+      {
+        "theme_id": "associate-attrition-from-timekeeping",
+        "theme_label": "Associate attrition citing weekend time reconstruction",
+        "product_area": "Work Capture",
+        "sentiment": "negative",
+        "severity": "high",
+        "confidence": 0.92,
+        "emerging_signal": true,
+        "evidence_quote": "We had two associates leave last year who specifically cited \"I spend my weekends reconstructing time\" in their exit interviews. That got attention.",
+        "speaker_role": "COO",
+        "reasoning": "Talent retention angle on timekeeping pain — less commonly surfaced, worth tracking."
+      },
+      {
+        "theme_id": "capture-privacy-optics",
+        "theme_label": "Activity-capture privacy optics with partners",
+        "product_area": "Privacy & Security",
+        "sentiment": "negative",
+        "severity": "high",
+        "confidence": 0.93,
+        "emerging_signal": false,
+        "evidence_quote": "Our partners are going to hear \"watches your applications\" and lose their minds. We had a near-revolt over a different monitoring tool two years ago.",
+        "speaker_role": "COO",
+        "reasoning": "Top-cited objection per the SE; deal-blocker if mishandled."
+      },
+      {
+        "theme_id": "ocg-narrative-rules",
+        "theme_label": "Client-specific OCG narrative rules complexity",
+        "product_area": "AI Narratives",
+        "sentiment": "mixed",
+        "severity": "medium",
+        "confidence": 0.88,
+        "emerging_signal": false,
+        "evidence_quote": "We have very specific client billing guidelines. Like, our top three clients each have a 40-page Outside Counsel Guidelines document. Different timekeeper formats. Different acceptable phrases. Can your system handle that?",
+        "speaker_role": "Director of Finance",
+        "reasoning": "Recurring concern across customer base; product supports it partially but transparency required."
+      },
+      {
+        "theme_id": "3e-udf-sync-limitation",
+        "theme_label": "3E custom UDF fields sync nightly, not real-time",
+        "product_area": "PMS Integration",
+        "sentiment": "negative",
+        "severity": "high",
+        "confidence": 0.94,
+        "emerging_signal": false,
+        "evidence_quote": "We use UDFs for practice group attribution. Nightly is not ideal.",
+        "speaker_role": "Director of Finance",
+        "reasoning": "Explicit gap; SE acknowledged heard from three accounts this quarter — pattern."
+      },
+      {
+        "theme_id": "competitive-trust-issue",
+        "theme_label": "Skepticism from competitors over-promising",
+        "product_area": "Onboarding & Support",
+        "sentiment": "neutral",
+        "severity": "medium",
+        "confidence": 0.85,
+        "emerging_signal": false,
+        "evidence_quote": "We looked at three of your competitors. Two of them said \"yes, handles everything.\" When everyone says yes I get suspicious.",
+        "speaker_role": "COO",
+        "reasoning": "Buyer values honesty/transparency — informs sales motion."
+      },
+      {
+        "theme_id": "analytics-depth-gap",
+        "theme_label": "Work intelligence analytics depth not on par with capture",
+        "product_area": "Work Intelligence & Analytics",
+        "sentiment": "negative",
+        "severity": "medium",
+        "confidence": 0.9,
+        "emerging_signal": false,
+        "evidence_quote": "We have the data. The view you're describing exists in a basic form but I'll be candid — it's not as polished as the timekeeping side. Our analytics roadmap for this year is heavy.",
+        "speaker_role": "Sales Engineer (Laurel)",
+        "reasoning": "Laurel-side admission — captured for product team awareness, not customer sentiment."
+      }
+    ],
+    "pain_points": [
+      {
+        "pain_point": "Partners weeks-to-months behind on time entry; one partner enters 6 months of time in a December weekend",
+        "product_area": "Work Capture",
+        "severity": "critical",
+        "frequency_signal": "systemic",
+        "evidence_quote": "Weeks. Some are months. We have one rainmaker who is famous for entering six months of time over a weekend in December.",
+        "speaker_role": "COO",
+        "confidence": 0.97
+      },
+      {
+        "pain_point": "Pre-bill narrative rewrites consume billing committee time (~15% of entries)",
+        "product_area": "AI Narratives",
+        "severity": "medium",
+        "frequency_signal": "recurring",
+        "evidence_quote": "We have a billing committee that rewrites maybe 15% of narratives before they go out.",
+        "speaker_role": "Director of Finance",
+        "confidence": 0.9
+      },
+      {
+        "pain_point": "Custom UDF fields in 3E only sync nightly",
+        "product_area": "PMS Integration",
+        "severity": "high",
+        "frequency_signal": "recurring",
+        "evidence_quote": "the piece that doesn't work in real time is custom UDF fields — those sync nightly",
+        "speaker_role": "Sales Engineer (Laurel)",
+        "confidence": 0.85
+      }
+    ],
+    "feature_requests": [
+      {
+        "request": "Heat-mapping across practice groups to identify under-leveraged associates and partner work that should be delegated down",
+        "product_area": "Work Intelligence & Analytics",
+        "request_type": "explicit",
+        "evidence_quote": "The thing I'd want to see is heat-mapping across practice groups — where are we under-leveraging associates? Where are partners doing work that should be delegated down?",
+        "speaker_role": "COO",
+        "confidence": 0.93
+      },
+      {
+        "request": "Real-time bidirectional sync for 3E custom UDF fields",
+        "product_area": "PMS Integration",
+        "request_type": "implicit",
+        "evidence_quote": "We use UDFs for practice group attribution. Nightly is not ideal.",
+        "speaker_role": "Director of Finance",
+        "confidence": 0.88
+      }
+    ],
+    "competitive_mentions": [
+      {
+        "mention": "Two competitors claimed they handle everything in OCG rules",
+        "context": "negative",
+        "evidence_quote": "We looked at three of your competitors. Two of them said \"yes, handles everything.\" When everyone says yes I get suspicious."
+      }
+    ],
+    "risk_flags": []
+  },
+
+  "zen_f7b71049bd27": {
+    "conversation_summary": "Existing customer (6 weeks live) flagging that they cannot self-serve per-client narrative styles, requiring support tickets for each OCG rule change. Specific to Wellington Capital Partners (second-largest client). Real frustration that this undermines value prop for biggest matters.",
+    "overall_sentiment": "negative",
+    "themes": [
+      {
+        "theme_id": "per-client-narrative-self-serve-missing",
+        "theme_label": "Per-client narrative styles not self-serve in admin",
+        "product_area": "Admin & Configuration",
+        "sentiment": "negative",
+        "severity": "high",
+        "confidence": 0.96,
+        "emerging_signal": false,
+        "evidence_quote": "I looked in the admin panel and I can see I can set firm-level style preferences but I can't find a per-client option.",
+        "speaker_role": "Billing Manager",
+        "reasoning": "Specific feature gap acknowledged by support as known limitation."
+      },
+      {
+        "theme_id": "ocg-undermining-value-prop",
+        "theme_label": "OCG-related rework undermining Laurel's value prop on largest matters",
+        "product_area": "AI Narratives",
+        "sentiment": "negative",
+        "severity": "high",
+        "confidence": 0.92,
+        "emerging_signal": false,
+        "evidence_quote": "This is becoming a real time sink and somewhat undermines the value prop for us with our biggest matters.",
+        "speaker_role": "Billing Manager",
+        "reasoning": "Customer explicitly framing this as eroding value perception."
+      }
+    ],
+    "pain_points": [
+      {
+        "pain_point": "Wellington kicked back 23 entries last month requiring manual rewrite and partner re-signature",
+        "product_area": "AI Narratives",
+        "severity": "high",
+        "frequency_signal": "recurring",
+        "evidence_quote": "Last month they kicked back 23 entries which I had to manually rewrite, and the partner had to re-sign them.",
+        "speaker_role": "Billing Manager",
+        "confidence": 0.95
+      },
+      {
+        "pain_point": "Need to file support tickets for every OCG rule change; not sustainable across 5 clients with detailed OCGs",
+        "product_area": "Admin & Configuration",
+        "severity": "high",
+        "frequency_signal": "systemic",
+        "evidence_quote": "We have 5 clients with detailed OCGs and I can see needing to tune each of them as their preferences shift. Going through support every time isn't sustainable.",
+        "speaker_role": "Billing Manager",
+        "confidence": 0.94
+      }
+    ],
+    "feature_requests": [
+      {
+        "request": "Self-serve admin UI for per-client narrative style rules / OCG management",
+        "product_area": "Admin & Configuration",
+        "request_type": "explicit",
+        "evidence_quote": "Please put my strongest +1 on the self-serve version. And if you have any timeline you can share, even a rough quarter, that helps me set expectations internally.",
+        "speaker_role": "Billing Manager",
+        "confidence": 0.97
+      }
+    ],
+    "competitive_mentions": [],
+    "risk_flags": []
+  },
+
+  "int_8873158228c6": {
+    "conversation_summary": "Audit associate at Brennan Crowe reports Zoom calls joined from mobile aren't being captured — affects ~40% of his calls during fieldwork season. Workaround offered but mobile capture is explicit roadmap gap.",
+    "overall_sentiment": "negative",
+    "themes": [
+      {
+        "theme_id": "mobile-capture-gap",
+        "theme_label": "Mobile (phone) Zoom/calls not captured by desktop assistant",
+        "product_area": "Mobile",
+        "sentiment": "negative",
+        "severity": "high",
+        "confidence": 0.95,
+        "emerging_signal": true,
+        "evidence_quote": "Mobile Zoom calls are not currently captured by the desktop assistant — we only see desktop activity. The mobile capture is on the roadmap but isn't live yet.",
+        "speaker_role": "Senior Audit Associate",
+        "reasoning": "Confirmed gap; significant during fieldwork season for accounting customers."
+      },
+      {
+        "theme_id": "fieldwork-mobile-impact",
+        "theme_label": "Mobile gap hits accounting fieldwork hardest",
+        "product_area": "Mobile",
+        "sentiment": "negative",
+        "severity": "high",
+        "confidence": 0.93,
+        "emerging_signal": true,
+        "evidence_quote": "I do a LOT of client calls from my phone when I'm at client sites. like 40% of my calls are mobile during fieldwork season",
+        "speaker_role": "Senior Audit Associate",
+        "reasoning": "Persona-specific signal: accounting/audit segment has disproportionate exposure."
+      }
+    ],
+    "pain_points": [
+      {
+        "pain_point": "Lost 2 of 4 client calls from yesterday's timesheet due to mobile capture gap",
+        "product_area": "Mobile",
+        "severity": "high",
+        "frequency_signal": "recurring",
+        "evidence_quote": "i had 4 client calls yesterday and only 2 showed up in my timesheet draft",
+        "speaker_role": "Senior Audit Associate",
+        "confidence": 0.96
+      }
+    ],
+    "feature_requests": [
+      {
+        "request": "Native mobile capture for calls and activity",
+        "product_area": "Mobile",
+        "request_type": "explicit",
+        "evidence_quote": "when is mobile coming? this is half my work life",
+        "speaker_role": "Senior Audit Associate",
+        "confidence": 0.95
+      }
+    ],
+    "competitive_mentions": [],
+    "risk_flags": []
+  },
+
+  "gon_505e94e935f4": {
+    "conversation_summary": "Sterling & Marsh QBR. Year-over-year hours captured up 9.2%, above benchmark. Two key issues: realization not climbing in proportion (partner pre-write-down behavior), and data-warehouse export missing for self-serve analytics. Also a 40-entry low-confidence incident from a model retrain.",
+    "overall_sentiment": "mixed",
+    "themes": [
+      {
+        "theme_id": "capture-uplift-not-converting-realization",
+        "theme_label": "Captured-hours uplift not converting proportionally to realization",
+        "product_area": "Work Intelligence & Analytics",
+        "sentiment": "mixed",
+        "severity": "medium",
+        "confidence": 0.91,
+        "emerging_signal": false,
+        "evidence_quote": "Our realization rate hasn't moved as much as I expected. We're up 1.2 points. Captured hours up 9, realization up 1.2 — there's a delta there.",
+        "speaker_role": "CFO",
+        "reasoning": "ROI narrative issue — partner pre-write-down is the blocker, but customer wants product help."
+      },
+      {
+        "theme_id": "data-warehouse-export-missing",
+        "theme_label": "No data export to customer warehouse; custom Looker views via Laurel",
+        "product_area": "Work Intelligence & Analytics",
+        "sentiment": "negative",
+        "severity": "high",
+        "confidence": 0.94,
+        "emerging_signal": false,
+        "evidence_quote": "Every time I want a custom view I have to ping you and you build it in Looker. We need self-serve analytics. Our analytics team is asking why we're paying for a platform where they can't query the underlying data.",
+        "speaker_role": "CFO",
+        "reasoning": "Self-serve analytics gap; mitigated by Q3 roadmap commitment but real today."
+      },
+      {
+        "theme_id": "model-retrain-disruption",
+        "theme_label": "Model retrain caused 40 entries flagged low-confidence overnight",
+        "product_area": "AI Narratives",
+        "sentiment": "negative",
+        "severity": "medium",
+        "confidence": 0.92,
+        "emerging_signal": true,
+        "evidence_quote": "We had a hiccup last month where the system flagged 40 entries as \"low confidence\" overnight and they all needed manual review the next morning. What happened?",
+        "speaker_role": "Managing Partner",
+        "reasoning": "Customer impact from a model update lacking customer comms — operational signal."
+      }
+    ],
+    "pain_points": [
+      {
+        "pain_point": "Six partners account for 70% of pre-bill write-downs because they don't trust auto-narratives on high-profile clients",
+        "product_area": "AI Narratives",
+        "severity": "medium",
+        "frequency_signal": "recurring",
+        "evidence_quote": "About 6 partners account for 70% of the pre-bill write-downs. They don't trust the auto-narratives for their high-profile clients.",
+        "speaker_role": "CFO",
+        "confidence": 0.93
+      },
+      {
+        "pain_point": "No advance notice on model updates that affect production usage",
+        "product_area": "Onboarding & Support",
+        "severity": "medium",
+        "frequency_signal": "first-mention",
+        "evidence_quote": "Just give us heads up next time. We can absorb a one-day disruption if we know about it.",
+        "speaker_role": "Managing Partner",
+        "confidence": 0.9
+      }
+    ],
+    "feature_requests": [
+      {
+        "request": "Client-level 'high-touch review required' flag that routes entries to partner review queue before billing",
+        "product_area": "AI Narratives",
+        "request_type": "explicit",
+        "evidence_quote": "It would help if there was a way to flag specific clients as \"high-touch review required\" so the partner gets the entry surfaced for review before it goes into the bill.",
+        "speaker_role": "Managing Partner",
+        "confidence": 0.92
+      },
+      {
+        "request": "Data warehouse export for self-serve analytics",
+        "product_area": "Work Intelligence & Analytics",
+        "request_type": "explicit",
+        "evidence_quote": "We need self-serve analytics. Our analytics team is asking why we're paying for a platform where they can't query the underlying data.",
+        "speaker_role": "CFO",
+        "confidence": 0.95
+      }
+    ],
+    "competitive_mentions": [],
+    "risk_flags": []
+  },
+
+  "zen_b879a378286d": {
+    "conversation_summary": "URGENT - Voss Adler 3E sync broken since 5 AM; 80 timekeepers can't post the day before month-end close. Root cause: 3E service-account credential rotation not monitored by Laurel. Third sync issue in 12 months; IT director surfaces churn signal.",
+    "overall_sentiment": "negative",
+    "themes": [
+      {
+        "theme_id": "credential-rotation-monitoring-gap",
+        "theme_label": "Laurel not monitoring customer credential rotation schedules",
+        "product_area": "PMS Integration",
+        "sentiment": "negative",
+        "severity": "critical",
+        "confidence": 0.96,
+        "emerging_signal": true,
+        "evidence_quote": "This is frustrating - we sent the rotation calendar to your team in February. Someone should have caught this.",
+        "speaker_role": "IT Director",
+        "reasoning": "Operational process gap that caused a production outage at month-end."
+      },
+      {
+        "theme_id": "repeat-3e-sync-issues",
+        "theme_label": "Repeat 3E sync incidents (3 in 12 months)",
+        "product_area": "PMS Integration",
+        "sentiment": "negative",
+        "severity": "critical",
+        "confidence": 0.97,
+        "emerging_signal": false,
+        "evidence_quote": "this is the third time in 12 months we've had a sync issue. Our partners are starting to ask whether we should look at alternatives.",
+        "speaker_role": "IT Director",
+        "reasoning": "Explicit churn signal from a repeat incident pattern."
+      }
+    ],
+    "pain_points": [
+      {
+        "pain_point": "Month-end close at risk: 80 timekeepers unable to post time the day before close",
+        "product_area": "PMS Integration",
+        "severity": "critical",
+        "frequency_signal": "recurring",
+        "evidence_quote": "We have 80 timekeepers who can't post yesterday's time. Month-end close is Friday. Need help now.",
+        "speaker_role": "IT Director",
+        "confidence": 0.97
+      }
+    ],
+    "feature_requests": [
+      {
+        "request": "Proactive credential-expiry monitoring with customer + CSM alerts",
+        "product_area": "PMS Integration",
+        "request_type": "implicit",
+        "evidence_quote": "We discussed monitoring for credential rotations.",
+        "speaker_role": "IT Director",
+        "confidence": 0.85
+      }
+    ],
+    "competitive_mentions": [],
+    "risk_flags": [
+      {
+        "flag": "churn_risk",
+        "rationale": "Three sync incidents in 12 months; partners questioning vendor",
+        "evidence_quote": "Our partners are starting to ask whether we should look at alternatives. I'm not threatening, I just need you to know that."
+      },
+      {
+        "flag": "repeat_issue",
+        "rationale": "Third instance of same integration class of issue",
+        "evidence_quote": "this is the third time in 12 months we've had a sync issue"
+      }
+    ]
+  },
+
+  "int_ceb1c22575cb": {
+    "conversation_summary": "Partner asking how to pause capture for a personal matter window and delete past captured activity. Smooth resolution. Underlying signal: privacy controls being exercised and customer confidence in the privacy posture.",
+    "overall_sentiment": "neutral",
+    "themes": [
+      {
+        "theme_id": "privacy-pause-and-delete-controls",
+        "theme_label": "Privacy controls (pause and delete) used by partners",
+        "product_area": "Privacy & Security",
+        "sentiment": "positive",
+        "severity": "low",
+        "confidence": 0.88,
+        "emerging_signal": false,
+        "evidence_quote": "is there a way to delete activities that already got captured? i forgot to pause earlier this week",
+        "speaker_role": "Partner",
+        "reasoning": "User successfully self-served on privacy controls — controls are working as intended."
+      }
+    ],
+    "pain_points": [],
+    "feature_requests": [],
+    "competitive_mentions": [],
+    "risk_flags": []
+  },
+
+  "gon_f8abeae14081": {
+    "conversation_summary": "Pemberton Lloyd renewal. Customer registered 'robotic-sounding narratives' on a high-profile matter that a client called out. Narrative-tuning settings exist but weren't surfaced by CSM. Pricing concession (3% vs requested 7%) tied to the issue. New feature ask: auto-summarize matter activity for partner meetings.",
+    "overall_sentiment": "mixed",
+    "themes": [
+      {
+        "theme_id": "narrative-feels-robotic-to-clients",
+        "theme_label": "AI narratives detectable as AI by sophisticated clients",
+        "product_area": "AI Narratives",
+        "sentiment": "negative",
+        "severity": "high",
+        "confidence": 0.95,
+        "emerging_signal": true,
+        "evidence_quote": "The narratives were technically accurate but read very robotic. The client said it sounded like an AI wrote them.",
+        "speaker_role": "Practice Director",
+        "reasoning": "Client-perceptible AI signature on narratives — brand risk; tunable but undisclosed by default."
+      },
+      {
+        "theme_id": "narrative-tuning-settings-not-surfaced",
+        "theme_label": "Narrative verbosity / human-polish settings exist but aren't enabled by default or surfaced by CSM",
+        "product_area": "Onboarding & Support",
+        "sentiment": "negative",
+        "severity": "high",
+        "confidence": 0.92,
+        "emerging_signal": false,
+        "evidence_quote": "The narrative engine has a verbosity setting and a \"human polish\" pass that's available but not turned on by default. Did your CSM walk you through that?",
+        "speaker_role": "CSM (Laurel)",
+        "reasoning": "Default product behavior not optimal; CSM playbook gap."
+      },
+      {
+        "theme_id": "matter-status-summary-feature",
+        "theme_label": "Auto-summary of weekly matter activity for partner meetings",
+        "product_area": "Work Intelligence & Analytics",
+        "sentiment": "neutral",
+        "severity": "medium",
+        "confidence": 0.9,
+        "emerging_signal": false,
+        "evidence_quote": "Our litigation partners would kill for a feature that auto-summarizes matter activity for the weekly partner meetings. They spend hours preparing those status reports.",
+        "speaker_role": "Senior Partner",
+        "reasoning": "Cited as one of the most-requested ideas — clear roadmap candidate."
+      }
+    ],
+    "pain_points": [
+      {
+        "pain_point": "Client kicked back bill on Thornton acquisition matter due to robotic narrative quality",
+        "product_area": "AI Narratives",
+        "severity": "high",
+        "frequency_signal": "first-mention",
+        "evidence_quote": "The Thornton acquisition. Three weeks in February. The narratives were technically accurate but read very robotic.",
+        "speaker_role": "Practice Director",
+        "confidence": 0.94
+      }
+    ],
+    "feature_requests": [
+      {
+        "request": "Auto-summarized matter activity report for weekly partner status meetings",
+        "product_area": "Work Intelligence & Analytics",
+        "request_type": "explicit",
+        "evidence_quote": "Our litigation partners would kill for a feature that auto-summarizes matter activity for the weekly partner meetings. They spend hours preparing those status reports. You have all the data.",
+        "speaker_role": "Senior Partner",
+        "confidence": 0.93
+      }
+    ],
+    "competitive_mentions": [],
+    "risk_flags": [
+      {
+        "flag": "escalation",
+        "rationale": "Client billing rejection tied to narrative quality; pricing pushback at renewal",
+        "evidence_quote": "two of our partners had a poor experience with the narrative quality on a high-profile matter, and a client kicked back the bill"
+      }
+    ]
+  },
+
+  "zen_6fdae12bbb99": {
+    "conversation_summary": "Klein & Roth partner Sandra Mueller requesting full removal from Laurel; not informed of opt-in. Onboarding/communication gap on the firm side. Handled cleanly but indicates firm-level rollout-comms issues.",
+    "overall_sentiment": "negative",
+    "themes": [
+      {
+        "theme_id": "rollout-comms-gap",
+        "theme_label": "User added to Laurel without explicit opt-in conversation",
+        "product_area": "Onboarding & Support",
+        "sentiment": "negative",
+        "severity": "high",
+        "confidence": 0.93,
+        "emerging_signal": false,
+        "evidence_quote": "I was added without an opt-in conversation and I am not comfortable.",
+        "speaker_role": "Partner",
+        "reasoning": "Firm-side communication issue, but Laurel onboarding should de-risk it."
+      }
+    ],
+    "pain_points": [
+      {
+        "pain_point": "User did not consent to or know about being onboarded to Laurel",
+        "product_area": "Onboarding & Support",
+        "severity": "high",
+        "frequency_signal": "recurring",
+        "evidence_quote": "I do not consent to having my activity tracked. I was added without an opt-in conversation",
+        "speaker_role": "Partner",
+        "confidence": 0.95
+      }
+    ],
+    "feature_requests": [],
+    "competitive_mentions": [],
+    "risk_flags": [
+      {
+        "flag": "escalation",
+        "rationale": "Partner requesting full removal; firm-internal trust issue",
+        "evidence_quote": "I need to be removed from the system entirely."
+      }
+    ]
+  },
+
+  "gon_90037ec0ba54": {
+    "conversation_summary": "Expansion conversation with Cromwell & Bach (existing audit customer) into tax practice. Capture coverage strong for CCH/ProSystem but GoSystem is window-only. Tax-specific narrative profile needs 60-day tuning. Strong industry-taxonomy gap in analytics.",
+    "overall_sentiment": "mixed",
+    "themes": [
+      {
+        "theme_id": "tax-software-coverage-gap",
+        "theme_label": "GoSystem detected but not deeply integrated (vs CCH/ProSystem)",
+        "product_area": "PMS Integration",
+        "sentiment": "negative",
+        "severity": "medium",
+        "confidence": 0.9,
+        "emerging_signal": true,
+        "evidence_quote": "GoSystem is detected as a window but we don't have deep integration there.",
+        "speaker_role": "AE (Laurel)",
+        "reasoning": "Legacy tax-software coverage gap surfacing as expansion blocker for accounting accounts."
+      },
+      {
+        "theme_id": "tax-narrative-profile-tuning",
+        "theme_label": "Tax narratives require dedicated 60-day tuning period (acceptance starts ~70%)",
+        "product_area": "AI Narratives",
+        "sentiment": "neutral",
+        "severity": "medium",
+        "confidence": 0.88,
+        "emerging_signal": false,
+        "evidence_quote": "Acceptance rates start around 70% and climb to 88-92% by day 60. We provision a tax narrative profile separately from the audit one.",
+        "speaker_role": "CSM (Laurel)",
+        "reasoning": "Known onboarding pattern for new practice areas; expectation-setting matters."
+      },
+      {
+        "theme_id": "industry-taxonomy-missing",
+        "theme_label": "Analytics lacks rich industry-vertical taxonomy for client-cohort analysis",
+        "product_area": "Work Intelligence & Analytics",
+        "sentiment": "negative",
+        "severity": "medium",
+        "confidence": 0.91,
+        "emerging_signal": true,
+        "evidence_quote": "We'd want to slice by client industry. Construction clients have totally different profitability profiles than tech clients. That's a gap for us.",
+        "speaker_role": "CFO",
+        "reasoning": "Repeated request per CSM. Analytics dimensionality gap."
+      }
+    ],
+    "pain_points": [
+      {
+        "pain_point": "Tax partners doing time entry on weekends because legacy tools don't fit tax workflow",
+        "product_area": "Work Capture",
+        "severity": "high",
+        "frequency_signal": "systemic",
+        "evidence_quote": "I can live with 70% for two months if it gets to 90. That's better than where we are today which is \"partners doing their own time on weekends.\"",
+        "speaker_role": "Tax Practice Leader",
+        "confidence": 0.92
+      }
+    ],
+    "feature_requests": [
+      {
+        "request": "Industry-vertical taxonomy in analytics for client-cohort slicing",
+        "product_area": "Work Intelligence & Analytics",
+        "request_type": "explicit",
+        "evidence_quote": "We'd want to slice by client industry. Construction clients have totally different profitability profiles than tech clients.",
+        "speaker_role": "CFO",
+        "confidence": 0.93
+      },
+      {
+        "request": "Deep GoSystem integration for tax-practice capture",
+        "product_area": "PMS Integration",
+        "request_type": "implicit",
+        "evidence_quote": "That's actually most of our work. CCH and ProSystem cover 85% of tax season.",
+        "speaker_role": "Tax Practice Leader",
+        "confidence": 0.85
+      }
+    ],
+    "competitive_mentions": [],
+    "risk_flags": []
+  },
+
+  "int_30eafdf4f53d": {
+    "conversation_summary": "Henderson associate Maria asking how to split Westlaw research time across three matters; AI defaulted to one block. Workaround offered (keep DMS matter folder open). User notes the autosplit got 'way better' in last update.",
+    "overall_sentiment": "positive",
+    "themes": [
+      {
+        "theme_id": "westlaw-multi-matter-clustering",
+        "theme_label": "Activity clustering struggles when one tool spans multiple matters without DMS signal",
+        "product_area": "Activity Clustering",
+        "sentiment": "mixed",
+        "severity": "low",
+        "confidence": 0.85,
+        "emerging_signal": false,
+        "evidence_quote": "the AI keeps grouping my research time on Westlaw into one giant block but I was actually working on three different matters",
+        "speaker_role": "Associate",
+        "reasoning": "Recognized clustering limitation; user accepted workaround."
+      },
+      {
+        "theme_id": "clustering-recent-improvement",
+        "theme_label": "Recent clustering model upgrade noticeably improved",
+        "product_area": "Activity Clustering",
+        "sentiment": "positive",
+        "severity": "low",
+        "confidence": 0.92,
+        "emerging_signal": true,
+        "evidence_quote": "honestly this used to bug me but the autosplit got way better in the last update",
+        "speaker_role": "Associate",
+        "reasoning": "Unprompted positive feedback on recent model change."
+      }
+    ],
+    "pain_points": [],
+    "feature_requests": [],
+    "competitive_mentions": [],
+    "risk_flags": []
+  },
+
+  "zen_288fd83a273d": {
+    "conversation_summary": "Voss Adler follow-up after sync outage. Credential-expiry monitor now shipped, Tom satisfied. Closed-loop on operational fix.",
+    "overall_sentiment": "positive",
+    "themes": [
+      {
+        "theme_id": "credential-monitor-shipped",
+        "theme_label": "Credential-expiry monitor shipped post-incident; customer satisfied",
+        "product_area": "PMS Integration",
+        "sentiment": "positive",
+        "severity": "low",
+        "confidence": 0.93,
+        "emerging_signal": false,
+        "evidence_quote": "Good. That's exactly what we needed.",
+        "speaker_role": "IT Director",
+        "reasoning": "Resolution; closes a previously-critical issue. Worth tracking as 'fading' status next cycle."
+      }
+    ],
+    "pain_points": [],
+    "feature_requests": [],
+    "competitive_mentions": [],
+    "risk_flags": []
+  },
+
+  "gon_599deb7ba12c": {
+    "conversation_summary": "Discovery call with Whitfield (60-person consulting). Non-hourly billing model. Wants engagement-cost / capacity intelligence rather than billing-narrative use case. Strong gap: margin data (revenue + cost) not natively ingested.",
+    "overall_sentiment": "mixed",
+    "themes": [
+      {
+        "theme_id": "margin-ingestion-gap-consulting",
+        "theme_label": "No native ingestion of revenue/cost data; time without margin is half the picture",
+        "product_area": "Work Intelligence & Analytics",
+        "sentiment": "negative",
+        "severity": "high",
+        "confidence": 0.94,
+        "emerging_signal": true,
+        "evidence_quote": "You're showing me time. I also want margin. Can you ingest revenue and cost data so the dashboards show profitability not just time?",
+        "speaker_role": "Founder/Managing Partner",
+        "reasoning": "Consulting-segment-specific value-prop gap. Workaround is BI export but limits in-product value."
+      },
+      {
+        "theme_id": "consulting-non-hourly-fit",
+        "theme_label": "Strong fit for consulting segment despite non-hourly billing model",
+        "product_area": "Work Intelligence & Analytics",
+        "sentiment": "positive",
+        "severity": "medium",
+        "confidence": 0.9,
+        "emerging_signal": false,
+        "evidence_quote": "The lift isn't in capture-for-billing, it's in understanding cost-of-delivery and capacity.",
+        "speaker_role": "AE (Laurel)",
+        "reasoning": "Positions Laurel value-prop for consulting; supports expansion thesis."
+      }
+    ],
+    "pain_points": [
+      {
+        "pain_point": "Cannot price or staff engagements accurately without time visibility",
+        "product_area": "Work Intelligence & Analytics",
+        "severity": "high",
+        "frequency_signal": "first-mention",
+        "evidence_quote": "I want to understand where my consultants' time actually goes so I can price better and staff better.",
+        "speaker_role": "Founder/Managing Partner",
+        "confidence": 0.92
+      }
+    ],
+    "feature_requests": [
+      {
+        "request": "Native ingestion of revenue and cost data to produce profitability dashboards (not just time)",
+        "product_area": "Work Intelligence & Analytics",
+        "request_type": "explicit",
+        "evidence_quote": "Can you ingest revenue and cost data so the dashboards show profitability not just time?",
+        "speaker_role": "Founder/Managing Partner",
+        "confidence": 0.95
+      }
+    ],
+    "competitive_mentions": [],
+    "risk_flags": []
+  },
+
+  "int_eab17f2503aa": {
+    "conversation_summary": "Morrison Frye associate Karen Liu reports narrative quality dramatically improved month-over-month; requests bulk-approve workflow. Strong organic positive signal.",
+    "overall_sentiment": "positive",
+    "themes": [
+      {
+        "theme_id": "narrative-march-retrain-positive",
+        "theme_label": "March narrative model retrain delivering perceptible quality improvement",
+        "product_area": "AI Narratives",
+        "sentiment": "positive",
+        "severity": "low",
+        "confidence": 0.95,
+        "emerging_signal": true,
+        "evidence_quote": "last month i was rewriting like half of them. this month i basically just approve and move on. whatever the team did, it worked.",
+        "speaker_role": "Associate",
+        "reasoning": "Strongly positive organic signal on a recent product change."
+      },
+      {
+        "theme_id": "bulk-approve-discovery",
+        "theme_label": "Users discovering bulk-approve workflow on their own",
+        "product_area": "Admin & Configuration",
+        "sentiment": "positive",
+        "severity": "low",
+        "confidence": 0.85,
+        "emerging_signal": false,
+        "evidence_quote": "is there a way to bulk-approve? at this point i'm clicking approve on like 30 entries a day",
+        "speaker_role": "Associate",
+        "reasoning": "Feature exists but discoverability could be better — minor UX signal."
+      }
+    ],
+    "pain_points": [],
+    "feature_requests": [],
+    "competitive_mentions": [],
+    "risk_flags": []
+  },
+
+  "zen_3ab38b612846": {
+    "conversation_summary": "Pemberton follow-up on narrative tuning session scheduled. Customer asking whether tuning is one-time or recurring.",
+    "overall_sentiment": "neutral",
+    "themes": [
+      {
+        "theme_id": "narrative-tuning-cadence",
+        "theme_label": "Narrative-tuning expected as quarterly recurring touchpoint",
+        "product_area": "Onboarding & Support",
+        "sentiment": "neutral",
+        "severity": "low",
+        "confidence": 0.85,
+        "emerging_signal": false,
+        "evidence_quote": "Best practice is to revisit quarterly, especially as new partners come on or client preferences shift.",
+        "speaker_role": "Support (Laurel)",
+        "reasoning": "Operational cadence — surfaces CSM workload implication."
+      }
+    ],
+    "pain_points": [],
+    "feature_requests": [],
+    "competitive_mentions": [],
+    "risk_flags": []
+  },
+
+  "gon_2f361f6b5db5": {
+    "conversation_summary": "Brennan Crowe pilot kickoff. Partners raise capture privacy/optics concerns and need leadership commitment that Laurel data is not used in individual performance management. Low-confidence flagging and source-activity transparency reassure them.",
+    "overall_sentiment": "mixed",
+    "themes": [
+      {
+        "theme_id": "leadership-commitment-needed",
+        "theme_label": "Need firm-leadership written commitment that Laurel data won't be used in performance reviews",
+        "product_area": "Privacy & Security",
+        "sentiment": "negative",
+        "severity": "high",
+        "confidence": 0.93,
+        "emerging_signal": false,
+        "evidence_quote": "The minute a partner pulls up someone's Laurel screen in a review, this whole thing falls apart.",
+        "speaker_role": "Partner",
+        "reasoning": "Rollout-success precondition; informs onboarding playbook."
+      },
+      {
+        "theme_id": "ai-hallucination-fear",
+        "theme_label": "Fear that AI fabricates activities; need source-activity transparency",
+        "product_area": "Work Capture",
+        "sentiment": "mixed",
+        "severity": "medium",
+        "confidence": 0.9,
+        "emerging_signal": false,
+        "evidence_quote": "The thing I'm worried about is the model making up activities. I want to be sure that if I can't verify it, I can reject it.",
+        "speaker_role": "Partner",
+        "reasoning": "Trust precondition; source-activities feature addresses it."
+      }
+    ],
+    "pain_points": [],
+    "feature_requests": [
+      {
+        "request": "Template language for firm-internal rollout communications and leadership commitments",
+        "product_area": "Onboarding & Support",
+        "request_type": "implicit",
+        "evidence_quote": "We can share template language from other firm rollouts.",
+        "speaker_role": "SE (Laurel)",
+        "confidence": 0.8
+      }
+    ],
+    "competitive_mentions": [],
+    "risk_flags": []
+  },
+
+  "zen_ffaa97555932": {
+    "conversation_summary": "Sterling & Marsh CFO requesting early access to data warehouse export (Snowflake). Constructive engagement; informs product roadmap.",
+    "overall_sentiment": "positive",
+    "themes": [
+      {
+        "theme_id": "warehouse-snowflake-early-access",
+        "theme_label": "Warehouse export early-access demand; Snowflake target confirmed",
+        "product_area": "Work Intelligence & Analytics",
+        "sentiment": "neutral",
+        "severity": "low",
+        "confidence": 0.88,
+        "emerging_signal": false,
+        "evidence_quote": "Push for Snowflake support if there's any uncertainty - that's what we're on.",
+        "speaker_role": "CFO",
+        "reasoning": "Confirms warehouse-destination priority for early-access cohort."
+      }
+    ],
+    "pain_points": [],
+    "feature_requests": [
+      {
+        "request": "Snowflake data warehouse export (early access)",
+        "product_area": "Work Intelligence & Analytics",
+        "request_type": "explicit",
+        "evidence_quote": "Push for Snowflake support if there's any uncertainty - that's what we're on.",
+        "speaker_role": "CFO",
+        "confidence": 0.92
+      }
+    ],
+    "competitive_mentions": [],
+    "risk_flags": []
+  },
+
+  "int_7fca8ec71279": {
+    "conversation_summary": "Anonymous associate confirming capture-privacy boundaries. Resolved but ends with 'I still feel weird about this' — latent unease signal across early-tenure users.",
+    "overall_sentiment": "mixed",
+    "themes": [
+      {
+        "theme_id": "associate-latent-unease",
+        "theme_label": "Latent associate unease with capture even after privacy questions answered",
+        "product_area": "Privacy & Security",
+        "sentiment": "negative",
+        "severity": "medium",
+        "confidence": 0.86,
+        "emerging_signal": true,
+        "evidence_quote": "ok. thanks. i still feel weird about this honestly.",
+        "speaker_role": "Associate",
+        "reasoning": "Resolution-without-buy-in pattern; worth tracking across associates."
+      }
+    ],
+    "pain_points": [],
+    "feature_requests": [],
+    "competitive_mentions": [],
+    "risk_flags": []
+  },
+
+  "gon_e8770d116abb": {
+    "conversation_summary": "Customer Advisory Board session with 8 firms. Dominant theme: 'matter context layer' — narratives are accurate but strategically empty without case context. Adoption-impact simulator and GDPR/UK compliance posture also requested.",
+    "overall_sentiment": "mixed",
+    "themes": [
+      {
+        "theme_id": "matter-context-layer",
+        "theme_label": "Narratives accurate but strategically empty; need matter context layer",
+        "product_area": "AI Narratives",
+        "sentiment": "negative",
+        "severity": "high",
+        "confidence": 0.95,
+        "emerging_signal": false,
+        "evidence_quote": "The current narratives are technically true but strategically empty.",
+        "speaker_role": "Customer (mid-size accounting)",
+        "reasoning": "Cross-firm consensus theme at CAB; high-priority roadmap candidate."
+      },
+      {
+        "theme_id": "matter-context-hallucination-risk",
+        "theme_label": "Matter context layer must avoid hallucinating activity",
+        "product_area": "AI Narratives",
+        "sentiment": "mixed",
+        "severity": "high",
+        "confidence": 0.92,
+        "emerging_signal": false,
+        "evidence_quote": "The minute the AI says I did something I didn't, the entire product loses trust.",
+        "speaker_role": "Customer (large law)",
+        "reasoning": "Constraint on matter-context implementation; trust-bound."
+      },
+      {
+        "theme_id": "adoption-impact-simulator",
+        "theme_label": "Adoption-impact revenue simulator for partner buy-in",
+        "product_area": "Work Intelligence & Analytics",
+        "sentiment": "neutral",
+        "severity": "medium",
+        "confidence": 0.88,
+        "emerging_signal": true,
+        "evidence_quote": "The single thing I want most is a \"what would happen to revenue if every partner stopped pre-bill writing down on auto-narratives\" simulator. Show me the upside of partner adoption.",
+        "speaker_role": "CFO (large firm)",
+        "reasoning": "Novel framing; helps land internal business case at customer firms."
+      },
+      {
+        "theme_id": "uk-gdpr-compliance-docs",
+        "theme_label": "GDPR / UK compliance docs delayed procurement closing",
+        "product_area": "Privacy & Security",
+        "sentiment": "negative",
+        "severity": "medium",
+        "confidence": 0.9,
+        "emerging_signal": false,
+        "evidence_quote": "We had a 2-month delay closing because procurement couldn't get answers.",
+        "speaker_role": "UK firm customer",
+        "reasoning": "Sales-cycle blocker for international firms; ISO 42001 in progress mitigates."
+      }
+    ],
+    "pain_points": [
+      {
+        "pain_point": "Narratives technically correct but lack matter strategy / context",
+        "product_area": "AI Narratives",
+        "severity": "high",
+        "frequency_signal": "systemic",
+        "evidence_quote": "Our biggest open issue is that the AI doesn't know our matter strategy. It writes accurate but contextless narratives.",
+        "speaker_role": "Customer (large law firm)",
+        "confidence": 0.95
+      }
+    ],
+    "feature_requests": [
+      {
+        "request": "Matter context layer — upload brief/strategy and have AI use it to enrich narratives (with hallucination guardrails)",
+        "product_area": "AI Narratives",
+        "request_type": "explicit",
+        "evidence_quote": "We need a way to give it the matter background - the case strategy, the client relationship dynamics - so the narratives feel like a senior associate wrote them, not an outsider describing the activity.",
+        "speaker_role": "Customer (large law firm)",
+        "confidence": 0.96
+      },
+      {
+        "request": "Adoption-impact / revenue simulator showing upside of partner adoption",
+        "product_area": "Work Intelligence & Analytics",
+        "request_type": "explicit",
+        "evidence_quote": "The single thing I want most is a \"what would happen to revenue if every partner stopped pre-bill writing down on auto-narratives\" simulator.",
+        "speaker_role": "CFO (large firm)",
+        "confidence": 0.95
+      },
+      {
+        "request": "Consulting engagement plan import — map activities to project phases",
+        "product_area": "Work Intelligence & Analytics",
+        "request_type": "explicit",
+        "evidence_quote": "For us it's less about narrative quality and more about engagement context. We'd love to attach our project plan and have the system map activities to phases.",
+        "speaker_role": "Customer (consulting)",
+        "confidence": 0.92
+      }
+    ],
+    "competitive_mentions": [],
+    "risk_flags": []
+  }
+}

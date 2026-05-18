@@ -1,0 +1,35 @@
+SOURCE: Intercom
+TYPE: In-app Chat
+DATE: 2026-04-09
+DURATION: 8 minutes
+ACCOUNT: Brennan Crowe & Associates (accounting, 95 professionals)
+USER: Michael Reyes (Senior Audit Associate)
+USER_ROLE: Fee Earner
+
+---
+
+Michael Reyes: hey is there a known issue with Zoom not being captured? I had 4 client calls yesterday and only 2 showed up in my timesheet draft
+
+Bot: Hi Michael! I'll get someone to help. One moment...
+
+Laurel Support (Priya R.): Hi Michael — sorry about that. Can you confirm: did you join those Zoom calls from the desktop app or via browser?
+
+Michael Reyes: desktop on the laptop, but i was on my phone for one of them. wait actually two of them
+
+Laurel Support (Priya R.): That's the issue. Mobile Zoom calls are not currently captured by the desktop assistant — we only see desktop activity. The mobile capture is on the roadmap but isn't live yet.
+
+Michael Reyes: ok that's a problem. I do a LOT of client calls from my phone when I'm at client sites. like 40% of my calls are mobile during fieldwork season
+
+Laurel Support (Priya R.): Understood. A workaround some users do: keep your laptop joined to the Zoom call in parallel even if you're using your phone for audio. The desktop client sees the calendar event and the Zoom window and creates the activity.
+
+Michael Reyes: that's awkward but ok. is there at least a way to manually add those calls easily? right now adding manual entries feels like the old way
+
+Laurel Support (Priya R.): Yes — go to your daily timesheet, click "Add activity," select the calendar event, and the AI will still generate the narrative for you based on the event details and any related emails. It's not as good as full capture but it's a lot better than free typing.
+
+Michael Reyes: ok fine. but seriously, when is mobile coming? this is half my work life
+
+Laurel Support (Priya R.): I'll get the latest from product and ping you. I see you're an audit associate — fieldwork is one of the segments where this matters most. I'm tagging this convo so product hears it.
+
+Michael Reyes: thanks. honestly otherwise the product is great, this is just the one thing
+
+---END---

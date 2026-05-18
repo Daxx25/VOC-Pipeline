@@ -1,0 +1,9 @@
+# Core pipeline has zero hard dependencies — stdlib only for ingest, validate,
+# store (sqlite3), cluster, trend detection, alerts, and brief generation.
+# The mock client works offline.
+
+# Required only if USE_REAL_API=1
+# Option 1 (recommended for demo, free tier): Groq via OpenAI-compatible SDK
+openai>=1.40.0
+# Option 2: Anthropic
+# anthropic>=0.39.0

@@ -1,0 +1,400 @@
+============================================================
+SOURCE: Gong | TYPE: QBR | DATE: 2026-03-22 | DURATION: 32min
+ACCOUNT: Sterling & Marsh LLP (220 attorneys, customer 18 months)
+PARTICIPANTS: Laurel - Kate Liu (CSM); Customer - Robert Hayes (Managing Partner), Linda Choi (CFO)
+============================================================
+
+[00:30] Kate Liu: Robert, Linda - thanks for the time. Let me start with the headline. Year over year, your captured billable hours per timekeeper are up 9.2%. That's above our benchmark.
+
+[01:10] Robert Hayes: That's real money. Our partners feel it too — fewer Sunday night time-entry marathons. The associates especially appreciate it.
+
+[01:35] Linda Choi: I want to flag two things though. First, our realization rate hasn't moved as much as I expected. We're up 1.2 points. Captured hours up 9, realization up 1.2 — there's a delta there.
+
+[02:08] Kate Liu: Fair point. Realization is downstream of write-down decisions which are partner judgment calls. The capture lift converts to revenue only if partners stop pre-writing-down. Have you done the analysis on which partners are doing that?
+
+[02:42] Linda Choi: We have. About 6 partners account for 70% of the pre-bill write-downs. They don't trust the auto-narratives for their high-profile clients.
+
+[03:15] Robert Hayes: Which is a training issue more than a product issue. But it would help if there was a way to flag specific clients as "high-touch review required" so the partner gets the entry surfaced for review before it goes into the bill.
+
+[03:45] Kate Liu: That's a good idea. There's a manual review queue today but it's at the timekeeper level, not client. I'll bring it back.
+
+[04:20] Linda Choi: Second thing. The work intelligence dashboards. We love the concept but every time I want a custom view I have to ping you and you build it in Looker. We need self-serve analytics. Our analytics team is asking why we're paying for a platform where they can't query the underlying data.
+
+[05:00] Kate Liu: Understood. The data export to your warehouse is on the roadmap for Q3. The self-serve report builder is further out.
+
+[05:20] Linda Choi: Q3 is fine for the warehouse export. That solves 80% of it.
+
+[continues - mostly positive, some discussion of expanding to consulting division]
+
+[27:40] Robert Hayes: One more thing. We had a hiccup last month where the system flagged 40 entries as "low confidence" overnight and they all needed manual review the next morning. What happened?
+
+[28:10] Kate Liu: That was a model retrain that didn't behave the way we expected on a sub-segment of your matter codes. We caught it in 24 hours and rolled back. Should not have happened. We're tightening the rollout process for model updates.
+
+[28:45] Robert Hayes: Just give us heads up next time. We can absorb a one-day disruption if we know about it.
+
+---END---
+
+
+============================================================
+SOURCE: Zendesk | TYPE: Support Ticket | TICKET_ID: ZD-48455 | DATE: 2026-04-13
+ACCOUNT: Voss Adler LLP (140 attorneys) | USER: Tom Bradford (IT Director)
+PRIORITY: High | TAGS: integration, 3e, sync-failure
+============================================================
+
+Tom Bradford [Apr 13, 8:02 AM]:
+URGENT - our 3E sync has been failing since 5 AM. We have 80 timekeepers who can't post yesterday's time. Month-end close is Friday. Need help now.
+
+Laurel Support (Alex K.) [Apr 13, 8:11 AM]:
+Tom - on it. Pulling logs now.
+
+Laurel Support (Alex K.) [Apr 13, 8:34 AM]:
+Found it. 3E had a credential rotation on your side that we weren't notified about. The service account password expired at 4 AM. I need your 3E admin to generate a new service account credential and send it via our secure share link (sending now).
+
+Tom Bradford [Apr 13, 9:20 AM]:
+New cred sent. This is frustrating - we sent the rotation calendar to your team in February. Someone should have caught this.
+
+Laurel Support (Alex K.) [Apr 13, 9:45 AM]:
+Sync restored. All entries from the backlog are queued and posting. Will be cleared in 30 minutes. Re: the rotation calendar - you're right, that should have been monitored on our end. I'm escalating internally to make sure we have a process for this. Apologies for the disruption.
+
+Tom Bradford [Apr 13, 10:30 AM]:
+All clear on our side. Look - I appreciate the fast fix. But this is the third time in 12 months we've had a sync issue. Our partners are starting to ask whether we should look at alternatives. I'm not threatening, I just need you to know that.
+
+Laurel Support (Alex K.) [Apr 13, 11:00 AM]:
+Heard. I'm escalating to your CSM Maria and our integration product team. You'll hear from Maria today.
+
+---END---
+
+
+============================================================
+SOURCE: Intercom | TYPE: In-app Chat | DATE: 2026-04-14
+ACCOUNT: Carter & Liu (corporate, 75 attorneys) | USER: Anonymous Partner
+============================================================
+
+User: how do i turn off the activity capture for a specific time window. i have a personal matter today and don't want anything tracked between 1-3pm
+
+Bot: Hi! I'll get someone to help.
+
+Laurel Support (Priya R.): Hi - happy to help. You can pause capture entirely from the system tray icon (right-click > Pause). To pause for a specific window, click Pause and select duration. Anything during a paused window won't be logged.
+
+User: ok. and does anyone see that i paused?
+
+Laurel Support (Priya R.): No one else has visibility into your capture activity, including pauses. The activity stream is yours alone.
+
+User: ok. one more thing. is there a way to delete activities that already got captured? i forgot to pause earlier this week
+
+Laurel Support (Priya R.): Yes - in your daily activity stream, you can select any activity and click delete. The activity is removed and won't appear in any aggregate reporting either.
+
+User: perfect. thanks
+
+---END---
+
+
+============================================================
+SOURCE: Gong | TYPE: Renewal Call | DATE: 2026-03-30 | DURATION: 28min
+ACCOUNT: Pemberton Lloyd (UK firm, 90 attorneys, customer 14 months)
+PARTICIPANTS: Laurel - James Park (CSM); Customer - Charles Whitmore (Senior Partner), Eleanor Vance (Practice Director)
+============================================================
+
+[00:45] Eleanor Vance: James, I'll be direct. We're going to renew but we want a price conversation. Two of our partners had a poor experience with the narrative quality on a high-profile matter, and a client kicked back the bill. That's not entirely your fault but it shook confidence.
+
+[01:30] James Park: Eleanor, can you tell me which matter? I want to look at what happened.
+
+[01:42] Eleanor Vance: The Thornton acquisition. Three weeks in February. The narratives were technically accurate but read very robotic. The client said it sounded like an AI wrote them.
+
+[02:18] Charles Whitmore: Which it did, obviously. But the point is they could tell. And in our line of work the appearance of human craftsmanship matters.
+
+[02:45] James Park: That's a really good signal and I'm glad you're sharing it. The narrative engine has a verbosity setting and a "human polish" pass that's available but not turned on by default. Did your CSM walk you through that?
+
+[03:15] Eleanor Vance: No. We weren't aware.
+
+[03:25] James Park: That's on us. I want to schedule a session with your billing committee to tune the narrative profile. There's a lot of dials that aren't exposed by default and I think we can dramatically improve the perceived quality.
+
+[continues with pricing discussion - 7% increase requested by Laurel, customer counters at 0%, eventual landing at 3%]
+
+[22:00] Charles Whitmore: One more thing on the product. Our litigation partners would kill for a feature that auto-summarizes matter activity for the weekly partner meetings. They spend hours preparing those status reports. You have all the data.
+
+[22:40] James Park: That's actually one of the most-requested ideas in our voice-of-customer. I'll add your firm to the early-access list when it comes up.
+
+[23:10] Charles Whitmore: Good.
+
+---END---
+
+
+============================================================
+SOURCE: Zendesk | TYPE: Support Ticket | TICKET_ID: ZD-48512 | DATE: 2026-04-15
+ACCOUNT: Klein & Roth (180 attorneys) | USER: Sandra Mueller (Partner)
+TAGS: privacy, capture, opt-out
+============================================================
+
+Sandra Mueller [Apr 15, 4:22 PM]:
+I need to be removed from the system entirely. I do not consent to having my activity tracked. I was added without an opt-in conversation and I am not comfortable.
+
+Laurel Support (Jordan T.) [Apr 15, 4:45 PM]:
+Sandra - completely understand. We can pause your account immediately and delete all historical data. Two clarifications:
+
+1. Your firm's admin (your timekeeping team) controls who has Laurel licenses. We can pause from our side but they'll see your account marked inactive.
+2. Per your firm's privacy policy with us, you alone have access to your activity data - it isn't visible to management.
+
+Would you like me to (a) pause now while you discuss with your firm, or (b) delete the historical data immediately?
+
+Sandra Mueller [Apr 15, 5:10 PM]:
+Pause now. Delete history. I'll have my own conversation with the firm about not being told.
+
+Laurel Support (Jordan T.) [Apr 15, 5:25 PM]:
+Done. Pause active, historical data deletion in progress (completes within 24 hours per our data policy). I've sent your CSM a heads-up so they can support the conversation on your firm's side.
+
+---END---
+
+
+============================================================
+SOURCE: Gong | TYPE: Expansion Call | DATE: 2026-04-02 | DURATION: 38min
+ACCOUNT: Cromwell & Bach (accounting, 280 professionals, customer 24 months)
+PARTICIPANTS: Laurel - Sarah Chen (AE), Kate Liu (CSM); Customer - Patricia Hayes (CFO), Mark Tanaka (Tax Practice Leader)
+============================================================
+
+[01:20] Patricia Hayes: We're at the point where we're ready to talk about rolling out to tax. Audit has been on Laurel for two years now and we're seeing real lift. Tax has been the holdout.
+
+[02:00] Mark Tanaka: I've been the holdout. I'll be honest. Tax work is structurally different from audit. Less time on calls, more in spreadsheets and tax software. I wasn't convinced the capture would work as well.
+
+[02:35] Sarah Chen: That's a fair concern. Mark, can I ask what tax software you're on?
+
+[02:42] Mark Tanaka: CCH Axcess and ProSystem fx primarily. Some legacy GoSystem.
+
+[02:55] Sarah Chen: We have capture integrations for CCH and ProSystem. GoSystem is detected as a window but we don't have deep integration there.
+
+[03:20] Mark Tanaka: That's actually most of our work. CCH and ProSystem cover 85% of tax season.
+
+[03:38] Patricia Hayes: What about review notes? Tax has a heavy review process. Senior reviews the prep, manager reviews the senior. A lot of that happens inside the tax software.
+
+[04:15] Sarah Chen: The capture sees the activity - which return, how long, what sections. The narrative side has been trained on audit narratives historically. We'd need to train a tax-specific narrative profile. Kate, you've done this for two accounting customers, right?
+
+[04:48] Kate Liu: Three, actually. The pattern is: 60-day tuning period during which the AI learns tax-specific language. Acceptance rates start around 70% and climb to 88-92% by day 60. We provision a tax narrative profile separately from the audit one.
+
+[05:30] Mark Tanaka: I can live with 70% for two months if it gets to 90. That's better than where we are today which is "partners doing their own time on weekends."
+
+[continues to discuss pilot scope, integration concerns specific to tax season timeline]
+
+[31:00] Patricia Hayes: Last topic. The work intelligence dashboards. For tax, we'd want to see partner-by-partner profitability across the season. Can we do that?
+
+[31:20] Kate Liu: You can today. The view is called "Practitioner Realization" and it breaks down by timekeeper, matter, and client. The dimensions that are weaker are anything client-cohort or industry-vertical based - we don't have a rich industry taxonomy yet.
+
+[31:55] Patricia Hayes: We'd want to slice by client industry. Construction clients have totally different profitability profiles than tech clients. That's a gap for us.
+
+[32:15] Kate Liu: I'll add your voice to the industry-taxonomy request. It's been asked for a few times.
+
+---END---
+
+
+============================================================
+SOURCE: Intercom | TYPE: In-app Chat | DATE: 2026-04-16
+ACCOUNT: Henderson Legal Group (60 attorneys) | USER: Maria Santos (Associate)
+============================================================
+
+Maria Santos: hi - quick question - the AI keeps grouping my research time on Westlaw into one giant block but I was actually working on three different matters. how do I fix that
+
+Laurel Support (Priya R.): Hi Maria - good question. The AI groups by inferred matter context. If the Westlaw searches don't have a clear matter signal it falls back to time-based grouping. A few ways to fix:
+
+1. Split the entry manually in your timesheet view - drag the divider where the matter changed
+2. If you have a matter open in your DMS at the same time as Westlaw, the AI uses that as context. Try keeping the matter folder open while researching
+3. Tag the Westlaw activity with the matter as you go (right-click in the activity stream)
+
+Maria Santos: ok #2 is news to me, I'll try that. honestly this used to bug me but the autosplit got way better in the last update
+
+Laurel Support (Priya R.): Glad to hear it improved! The clustering model had a big upgrade last month.
+
+Maria Santos: thanks
+
+---END---
+
+
+============================================================
+SOURCE: Zendesk | TYPE: Support Ticket | TICKET_ID: ZD-48587 | DATE: 2026-04-17
+ACCOUNT: Voss Adler LLP | USER: Tom Bradford (IT Director)
+TAGS: integration, 3e, sync, repeat-issue
+============================================================
+
+Tom Bradford [Apr 17, 7:55 AM]:
+Following up from ZD-48455. We discussed monitoring for credential rotations. Has anything been implemented? We have another rotation coming on May 3.
+
+Laurel Support (Alex K.) [Apr 17, 9:30 AM]:
+Tom - yes. Engineering shipped a credential expiry monitor last week. Your service account is flagged for rotation reminder 7 days out. You'll get an email to it.tomb@vossadler.com and to your CSM Maria. We'll also schedule a brief sync the day before to confirm we have the new cred ready.
+
+Tom Bradford [Apr 17, 10:15 AM]:
+Good. That's exactly what we needed.
+
+---END---
+
+
+============================================================
+SOURCE: Gong | TYPE: Discovery Call | DATE: 2026-04-05 | DURATION: 41min
+ACCOUNT: Whitfield Strategy Group (consulting, 60 consultants)
+PARTICIPANTS: Laurel - Sarah Chen (AE); Customer - Daniel Whitfield (Founder/Managing Partner)
+============================================================
+
+[01:00] Daniel Whitfield: I'll cut to the chase. We don't bill hourly. We bill on engagement value. So why am I here? Because I want to understand where my consultants' time actually goes so I can price better and staff better.
+
+[01:35] Sarah Chen: That's actually a great fit for us. Most of our consulting customers are not hourly. The lift isn't in capture-for-billing, it's in understanding cost-of-delivery and capacity.
+
+[02:10] Daniel Whitfield: Walk me through what I'd see.
+
+[02:20] Sarah Chen: At the end of each engagement, you'd see total hours by phase, by consultant, by activity type. You'd see realization against your priced engagement value. You'd see who got over-leveraged. Over time you'd build a benchmark of "engagement X type with profile Y consultants takes Z hours" - that becomes your pricing model.
+
+[03:00] Daniel Whitfield: That's exactly what I want. Question: my consultants will resist time tracking. They came from firms that did it and hated it. What do I tell them?
+
+[03:30] Sarah Chen: Two pitches. First, the capture is passive - they're not entering time, they're just working. Second, the data is theirs - they see their own utilization. We've found consultants actually appreciate it once they realize they're not being surveilled.
+
+[continues]
+
+[35:00] Daniel Whitfield: Pricing. We're 60 people. What's the damage?
+
+[35:15] Sarah Chen: For consulting, we typically price per professional per month. At 60 seats you're looking at...
+
+[continues with pricing]
+
+[39:30] Daniel Whitfield: One more. I love what I'm seeing on the analytics side. But here's the gap. You're showing me time. I also want margin. Can you ingest revenue and cost data so the dashboards show profitability not just time?
+
+[39:55] Sarah Chen: Not natively. We have a finance integration on the roadmap but today you'd export time data and combine in your BI tool. Most of our consulting customers do that.
+
+[40:20] Daniel Whitfield: That's a meaningful gap. Time without margin is half the picture for me.
+
+---END---
+
+
+============================================================
+SOURCE: Intercom | TYPE: In-app Chat | DATE: 2026-04-12
+ACCOUNT: Morrison Frye LLP (35 attorneys) | USER: Karen Liu (Associate)
+============================================================
+
+Karen Liu: hey i just want to say the new narrative quality is awesome. last month i was rewriting like half of them. this month i basically just approve and move on. whatever the team did, it worked.
+
+Laurel Support (Priya R.): Karen - thank you, that's amazing to hear! The narrative model had a major retrain in March. I'll share this with the team.
+
+Karen Liu: also is there a way to bulk-approve? at this point i'm clicking approve on like 30 entries a day
+
+Laurel Support (Priya R.): Yes - in your timesheet view there's a "Select All" then "Approve" action at the top. Filter by confidence > 90% first so you only bulk-approve high confidence ones.
+
+Karen Liu: omg that's exactly what i needed thanks
+
+---END---
+
+
+============================================================
+SOURCE: Zendesk | TYPE: Support Ticket | TICKET_ID: ZD-48634 | DATE: 2026-04-18
+ACCOUNT: Pemberton Lloyd | USER: Eleanor Vance (Practice Director)
+TAGS: narratives, tuning, follow-up
+============================================================
+
+Eleanor Vance [Apr 18, 10:30 AM]:
+Following up after our renewal conversation. James said you can tune the narrative engine for our firm style. Can we get this scheduled? The "robotic" feedback came from our most important client and I want to fix it before next billing cycle.
+
+Laurel Support (Alex K.) [Apr 18, 11:00 AM]:
+Eleanor - yes. I see James scheduled a Narrative Profile Tuning session for next Tuesday. The agenda: walk through your firm style guide, sample existing narratives, identify the dimensions to adjust (verbosity, technicality, voice). Output: tuned profile within 5 business days.
+
+Eleanor Vance [Apr 18, 11:45 AM]:
+Perfect. One question: is this something we'll need to redo periodically or is it a one-time setup?
+
+Laurel Support (Alex K.) [Apr 18, 12:10 PM]:
+Best practice is to revisit quarterly, especially as new partners come on or client preferences shift. We can schedule it as a recurring touchpoint.
+
+---END---
+
+
+============================================================
+SOURCE: Gong | TYPE: Pilot Kickoff | DATE: 2026-04-10 | DURATION: 22min
+ACCOUNT: Brennan Crowe & Associates | PARTICIPANTS: Laurel - Marcus Diaz (SE); Customer - 3 audit partners, IT lead
+============================================================
+
+[01:00] Partner 1: Before we start, I want to register a concern that I think a lot of our partners share. The capture happening on our work laptops feels invasive even if technically only we see the data. The optics with associates and staff is going to be a challenge.
+
+[01:35] Marcus Diaz: Heard. I'll share what other firms have done. The biggest unlock is a clear internal communication that explains: (1) timekeepers are the only ones who see their stream, (2) admin sees aggregates only, (3) firm leadership commits in writing to not use Laurel data for individual performance management. We can share template language from other firm rollouts.
+
+[02:30] Partner 2: That last one is the key. The minute a partner pulls up someone's Laurel screen in a review, this whole thing falls apart.
+
+[continues with pilot scope]
+
+[15:00] Partner 3: I noticed in the demo that the system flags low-confidence entries. What happens to those? Do they just sit there?
+
+[15:20] Marcus Diaz: They go into a review queue at the top of your daily timesheet. The AI is saying "I'm not sure about this one." Usually you can resolve in 5 seconds - the matter context wasn't clear but you know what you were doing.
+
+[15:55] Partner 3: Good. The thing I'm worried about is the model making up activities. I want to be sure that if I can't verify it, I can reject it.
+
+[16:15] Marcus Diaz: Every entry has a "source activities" view. You can see exactly what files, apps, calendar events, emails informed the entry. If something doesn't match, you reject it and the model learns.
+
+---END---
+
+
+============================================================
+SOURCE: Zendesk | TYPE: Support Ticket | TICKET_ID: ZD-48701 | DATE: 2026-04-19
+ACCOUNT: Sterling & Marsh LLP | USER: Linda Choi (CFO)
+TAGS: analytics, data-export, warehouse
+============================================================
+
+Linda Choi [Apr 19, 3:15 PM]:
+Following up on our QBR. Kate mentioned data warehouse export is targeted for Q3. Can we get on the early access list? Our analytics team wants to start scoping the integration now.
+
+Laurel Support (Jordan T.) [Apr 19, 4:00 PM]:
+Linda - absolutely. I've added Sterling & Marsh to the early access list. You'll be among the first cohort. Kate will set up an intro with the product manager on data platform later this month so your team can review the schema.
+
+Linda Choi [Apr 19, 4:30 PM]:
+Great. Push for Snowflake support if there's any uncertainty - that's what we're on.
+
+Laurel Support (Jordan T.) [Apr 19, 4:45 PM]:
+Snowflake is a primary target. Confirmed.
+
+---END---
+
+
+============================================================
+SOURCE: Intercom | TYPE: In-app Chat | DATE: 2026-04-15
+ACCOUNT: Anonymous | USER: Anonymous Associate
+============================================================
+
+User: real talk. is there any way for a partner to see what apps i use during the day? i'm seeing some weird stuff in my timesheet that suggests it's tracking sites it shouldn't
+
+Laurel Support (Priya R.): Hi - to be clear: no one at your firm except you can see your activity stream. Your manager, IT, leadership - none of them can see what apps or sites are in your capture. That's by design.
+
+To check what's being tracked, go to Settings > Capture Sources. You'll see the full list of apps and URL patterns being captured. You can disable any of them.
+
+User: ok. but the entries that get posted to billing - does my admin see what app the work was done in?
+
+Laurel Support (Priya R.): No. The billing entry shows the matter, time, narrative, and (optionally) the activity category like "email" or "drafting." It does not show the specific app or URL.
+
+User: ok. one more. if i delete activities does my manager get a notification
+
+Laurel Support (Priya R.): No notifications, no audit trail visible to anyone but you.
+
+User: ok. thanks. i still feel weird about this honestly.
+
+---END---
+
+
+============================================================
+SOURCE: Gong | TYPE: Customer Advisory Board Session | DATE: 2026-03-15 | DURATION: 60min
+ACCOUNT: Multi-customer (8 firms represented) | PARTICIPANTS: Laurel product team + customer representatives
+============================================================
+
+[Excerpt from theme discussion on AI Narratives]
+
+[12:00] Customer (large law firm): Our biggest open issue is that the AI doesn't know our matter strategy. It writes accurate but contextless narratives. We need a way to give it the matter background - the case strategy, the client relationship dynamics - so the narratives feel like a senior associate wrote them, not an outsider describing the activity.
+
+[12:45] Customer (mid-size accounting): Strong plus one. For tax season we're writing narratives like "Prepared Section 199A analysis for client return" when what we mean is "Worked through three reorganization scenarios and recommended option 2 based on owner exit timeline." The current narratives are technically true but strategically empty.
+
+[13:30] Customer (consulting): For us it's less about narrative quality and more about engagement context. We'd love to attach our project plan and have the system map activities to phases.
+
+[14:15] Laurel PM: This is something we're scoping. Internally we call it "matter context layer" - the idea is the firm or matter team uploads a brief, the AI uses it to enrich narratives. The risk is hallucination - the AI claiming things were done that weren't. We're being careful.
+
+[15:00] Customer (large law): Right answer. The minute the AI says I did something I didn't, the entire product loses trust.
+
+[continues with discussion of analytics roadmap]
+
+[34:00] Customer (CFO of large firm): The single thing I want most is a "what would happen to revenue if every partner stopped pre-bill writing down on auto-narratives" simulator. Show me the upside of partner adoption.
+
+[34:40] Laurel PM: Good framing. Adoption-impact dashboards are a thing we should build.
+
+[continues with discussion of integrations]
+
+[48:00] Customer (UK firm): I want to flag - the GDPR / UK compliance posture needs to be clearer in your sales materials. We had a 2-month delay closing because procurement couldn't get answers.
+
+[48:30] Laurel PM: Noted. We're investing in compliance docs. ISO 42001 cert is in progress.
+
+---END---

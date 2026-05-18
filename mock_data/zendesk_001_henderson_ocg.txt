@@ -1,0 +1,49 @@
+SOURCE: Zendesk
+TYPE: Support Ticket
+TICKET_ID: ZD-48291
+DATE: 2026-04-11
+PRIORITY: Medium
+STATUS: Open
+ACCOUNT: Henderson Legal Group (62 attorneys)
+USER: Patricia Lawson (Billing Manager)
+USER_ROLE: Operations
+TAGS: narratives, ocg, client-billing
+
+---
+
+Patricia Lawson [Apr 11, 9:14 AM]:
+Hi Laurel team — we've been live for 6 weeks now and overall we're really happy, but I need to flag something that's becoming a recurring problem. The AI-generated narratives are great for most of our work BUT for one specific client (Wellington Capital Partners — our second-largest client) we keep having to rewrite the entries before they go out.
+
+The issue is Wellington's OCG requires very specific phrasing — they want "Conferred with [name] regarding [matter]" not "Spoke with..." and they REJECT any narrative that contains the word "review" without specifying what was reviewed. Their billing review team is brutal. Last month they kicked back 23 entries which I had to manually rewrite, and the partner had to re-sign them.
+
+Is there a way to add a client-specific narrative style that overrides the default? I looked in the admin panel and I can see I can set firm-level style preferences but I can't find a per-client option.
+
+This is becoming a real time sink and somewhat undermines the value prop for us with our biggest matters.
+
+---
+
+Laurel Support (Jordan T.) [Apr 11, 11:02 AM]:
+Hi Patricia,
+
+Thanks for the detailed write-up — really helpful. You've hit on a known limitation. Per-client narrative styles are not yet available as a self-serve admin feature. What we can do today:
+
+1. Our customer success team can manually configure client-specific narrative rules on the backend for high-priority clients (we'd do this for Wellington given the volume).
+2. The system will then apply Wellington-specific phrasing for any time entries on Wellington matters going forward.
+
+I'll loop in your CSM, Alex, to schedule that today. The downside: it's not self-serve, so any future rule changes require a support ticket.
+
+This is something product is actively working on for self-serve OCG management. I'll flag your ticket as a vote for that roadmap item.
+
+---
+
+Patricia Lawson [Apr 11, 11:47 AM]:
+Thanks Jordan. The manual configuration helps for now. Honestly the broader frustration is that this is the kind of thing I'd expect to be able to control as an admin. We have 5 clients with detailed OCGs and I can see needing to tune each of them as their preferences shift. Going through support every time isn't sustainable.
+
+Please put my strongest +1 on the self-serve version. And if you have any timeline you can share, even a rough quarter, that helps me set expectations internally.
+
+---
+
+Laurel Support (Jordan T.) [Apr 11, 2:30 PM]:
+Vote logged. I can't share a date but I'll flag this conversation to product directly. Alex will reach out within 24 hours re: the manual config for Wellington.
+
+---END---

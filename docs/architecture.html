@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Architecture · Laurel Customer Insights Pipeline</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Inter+Tight:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #F4EFE6;
+    --paper: #FBF8F1;
+    --ink: #1A1612;
+    --ink-muted: #5C5247;
+    --oxblood: #7A1F2B;
+    --sage: #506B5A;
+    --brass: #A88B3D;
+    --rule: rgba(26, 22, 18, 0.2);
+    --display: "Cormorant Garamond", Georgia, serif;
+    --body: "Inter Tight", -apple-system, sans-serif;
+    --mono: "IBM Plex Mono", monospace;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 40px; background: var(--bg); color: var(--ink); font-family: var(--body); max-width: 1400px; }
+  header { border-bottom: 2px solid var(--ink); padding-bottom: 16px; margin-bottom: 32px; }
+  .overline { font-family: var(--mono); font-size: 10px; letter-spacing: 0.25em; text-transform: uppercase; color: var(--ink-muted); }
+  h1 { font-family: var(--display); font-weight: 500; font-size: 44px; letter-spacing: -0.025em; margin: 4px 0 0; }
+  h1 em { color: var(--oxblood); }
+  .subtitle { font-family: var(--body); font-size: 13px; color: var(--ink-muted); margin-top: 8px; }
+  .diagram { background: var(--paper); border: 1px solid var(--ink); padding: 28px; overflow-x: auto; }
+  .row { display: flex; align-items: stretch; justify-content: space-between; gap: 14px; margin-bottom: 10px; }
+  .stage { flex: 1; background: var(--bg); border: 1px solid var(--ink); padding: 14px; min-height: 100px; position: relative; }
+  .stage.accent-oxblood { border-color: var(--oxblood); border-width: 1.5px; }
+  .stage.accent-brass { border-color: var(--brass); border-width: 1.5px; }
+  .stage.accent-sage { border-color: var(--sage); border-width: 1.5px; }
+  .stage-label { font-family: var(--mono); font-size: 9px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--ink-muted); margin-bottom: 5px; }
+  .stage-title { font-family: var(--display); font-size: 17px; font-weight: 500; line-height: 1.2; margin-bottom: 5px; }
+  .stage-detail { font-family: var(--body); font-size: 11px; color: var(--ink-muted); line-height: 1.4; }
+  .tool-tag { display: inline-block; margin-top: 8px; margin-right: 4px; padding: 2px 6px; border: 1px solid var(--ink); font-family: var(--mono); font-size: 9px; letter-spacing: 0.05em; background: var(--paper); color: var(--ink); }
+  .tool-tag.laurel { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+  .tool-tag.build { background: var(--brass); color: var(--paper); border-color: var(--brass); }
+  .arrow { display: flex; align-items: center; justify-content: center; font-family: var(--display); font-size: 24px; color: var(--ink-muted); min-width: 20px; }
+  .swimlane { border: 1px dashed var(--rule); padding: 16px; margin-bottom: 18px; position: relative; }
+  .swimlane-label { position: absolute; top: -10px; left: 16px; background: var(--paper); padding: 0 8px; font-family: var(--mono); font-size: 10px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--ink-muted); }
+  .branch { display: flex; gap: 14px; margin-top: 10px; }
+  .branch .stage { flex: 1; }
+  .legend { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--rule); display: flex; gap: 28px; flex-wrap: wrap; }
+  .legend-item { display: flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-muted); }
+  .legend-swatch { display: inline-block; padding: 1px 5px; border: 1px solid; font-size: 9px; font-family: var(--mono); }
+  .notes { margin-top: 28px; padding: 22px; background: var(--paper); border-left: 3px solid var(--oxblood); }
+  .notes h2 { font-family: var(--display); font-size: 22px; font-weight: 500; margin: 0 0 10px; }
+  .notes p { font-family: var(--body); font-size: 13px; line-height: 1.6; color: var(--ink); margin: 0 0 8px; }
+  .notes code { font-family: var(--mono); font-size: 11px; background: var(--bg); padding: 1px 4px; border-radius: 2px; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="overline">Laurel Customer Insights Pipeline</div>
+  <h1>System <em>Architecture</em></h1>
+  <div class="subtitle">
+    Black tags = Laurel's existing tool stack (Gong, Intercom, Salesforce, Linear, Slack, Notion, Claude API).<br/>
+    Brass tags = automation glue Laurel already uses (n8n, Dust, Lovable).&nbsp; Outlined tags = pieces this prototype builds.
+  </div>
+</header>
+
+<div class="diagram">
+
+  <div class="swimlane">
+    <div class="swimlane-label">1. Sources</div>
+    <div class="row">
+      <div class="stage">
+        <div class="stage-label">Source</div>
+        <div class="stage-title">Gong recordings</div>
+        <div class="stage-detail">Call transcripts (discovery, QBR, renewal, CAB) + metadata.</div>
+        <span class="tool-tag laurel">Gong</span>
+      </div>
+      <div class="stage">
+        <div class="stage-label">Source</div>
+        <div class="stage-title">Support tickets &amp; chats</div>
+        <div class="stage-detail">Customer service threads with priority flags, tags, persona.</div>
+        <span class="tool-tag laurel">Intercom</span>
+      </div>
+      <div class="stage">
+        <div class="stage-label">Source</div>
+        <div class="stage-title">CRM context</div>
+        <div class="stage-detail">Account ARR, renewal date, CSM owner — joined at extraction time.</div>
+        <span class="tool-tag laurel">Salesforce</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="swimlane">
+    <div class="swimlane-label">2. Orchestration &amp; ingest</div>
+    <div class="row">
+      <div class="stage">
+        <div class="stage-label">Trigger</div>
+        <div class="stage-title">Webhook / poll</div>
+        <div class="stage-detail">Gong "call processed" event; Intercom new-ticket webhook. Replaces directory polling in the prototype.</div>
+        <span class="tool-tag build">n8n</span>
+      </div>
+      <div class="arrow">→</div>
+      <div class="stage">
+        <div class="stage-label">Stage</div>
+        <div class="stage-title">Ingestion adapter</div>
+        <div class="stage-detail">Normalize Gong/Intercom payloads into one Conversation schema. Idempotent by source+id.</div>
+        <span class="tool-tag">pipeline.py</span>
+      </div>
+      <div class="arrow">→</div>
+      <div class="stage">
+        <div class="stage-label">Stage</div>
+        <div class="stage-title">Source classifier &amp; chunker</div>
+        <div class="stage-detail">Pick conversation type → select SOURCE_GUIDANCE block. Long calls split with overlap; tickets passed whole.</div>
+        <span class="tool-tag">pipeline.py</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="swimlane">
+    <div class="swimlane-label">3. Extraction &amp; validation (the trust layer)</div>
+    <div class="row">
+      <div class="stage accent-oxblood">
+        <div class="stage-label">LLM</div>
+        <div class="stage-title">Structured extraction</div>
+        <div class="stage-detail">One prompt, one schema. Returns themes + sentiment + severity + confidence + verbatim quotes + risk flags.</div>
+        <span class="tool-tag laurel">Claude API</span>
+        <span class="tool-tag build">Dust</span>
+      </div>
+      <div class="arrow">→</div>
+      <div class="stage accent-oxblood">
+        <div class="stage-label">Deterministic</div>
+        <div class="stage-title">Validation</div>
+        <div class="stage-detail">Allowlist checks. <strong>Quote grounding:</strong> every cited quote must appear in the source. Failures route to review queue.</div>
+        <span class="tool-tag">pipeline.py</span>
+      </div>
+      <div class="arrow">↘</div>
+      <div class="stage accent-brass">
+        <div class="stage-label">Human-in-loop</div>
+        <div class="stage-title">Review queue</div>
+        <div class="stage-detail">Ungrounded quotes + confidence &lt; 0.7 → PM reviews weekly before publishing. Approvals refine the taxonomy.</div>
+        <span class="tool-tag">SQLite</span>
+        <span class="tool-tag laurel">Notion DB</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="swimlane">
+    <div class="swimlane-label">4. Store, cluster, enrich</div>
+    <div class="row">
+      <div class="stage">
+        <div class="stage-label">Persistence</div>
+        <div class="stage-title">Storage</div>
+        <div class="stage-detail">Prototype: SQLite. Production: warehouse + vector DB for canonical theme index.</div>
+        <span class="tool-tag">SQLite</span>
+      </div>
+      <div class="arrow">→</div>
+      <div class="stage accent-sage">
+        <div class="stage-label">Nightly batch</div>
+        <div class="stage-title">Canonicalization</div>
+        <div class="stage-detail">Merge new theme_ids into canonical taxonomy. Prototype: keyword. Prod: embeddings + LLM clustering prompt.</div>
+        <span class="tool-tag laurel">Claude API</span>
+      </div>
+      <div class="arrow">→</div>
+      <div class="stage accent-sage">
+        <div class="stage-label">Nightly batch</div>
+        <div class="stage-title">Trend detection</div>
+        <div class="stage-detail">Recent vs. prior 14-day window per canonical theme. Status: emerging / established / fading / stable.</div>
+        <span class="tool-tag">pipeline.py</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="swimlane">
+    <div class="swimlane-label">5. Delivery to stakeholders</div>
+    <div class="branch">
+      <div class="stage">
+        <div class="stage-label">Push</div>
+        <div class="stage-title">Alerts</div>
+        <div class="stage-detail">Emerging trends and critical pain points fire the moment they cross thresholds.</div>
+        <span class="tool-tag laurel">Slack</span>
+      </div>
+      <div class="stage">
+        <div class="stage-label">Scheduled</div>
+        <div class="stage-title">Weekly exec brief</div>
+        <div class="stage-detail">Markdown with computed metrics, quotes, recommendations. Posted to leadership channel and archived in Notion.</div>
+        <span class="tool-tag laurel">Notion</span>
+        <span class="tool-tag laurel">Slack</span>
+      </div>
+      <div class="stage">
+        <div class="stage-label">Pull</div>
+        <div class="stage-title">Investigation dashboard</div>
+        <div class="stage-detail">Where PMs dig deeper after seeing a signal in Slack. Optional — not the primary surface.</div>
+        <span class="tool-tag">React + Vite</span>
+        <span class="tool-tag build">Lovable</span>
+      </div>
+      <div class="stage">
+        <div class="stage-label">Future</div>
+        <div class="stage-title">Auto-draft Linear tickets</div>
+        <div class="stage-detail">Phase 2. Validated emerging patterns become draft tickets for PM review.</div>
+        <span class="tool-tag laurel">Linear</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="legend">
+    <div class="legend-item">
+      <span class="legend-swatch" style="background: var(--ink); color: var(--paper); border-color: var(--ink);">Black</span>
+      Laurel's existing tools — no new procurement
+    </div>
+    <div class="legend-item">
+      <span class="legend-swatch" style="background: var(--brass); color: var(--paper); border-color: var(--brass);">Brass</span>
+      Glue tools (n8n / Dust / Lovable)
+    </div>
+    <div class="legend-item">
+      <span class="legend-swatch" style="background: var(--paper); border-color: var(--ink);">Outlined</span>
+      What this prototype builds (~700 lines)
+    </div>
+  </div>
+</div>
+
+<div class="notes">
+  <h2>Why this shape</h2>
+  <p><strong>Almost no new tooling.</strong> The architecture lives inside Laurel's existing stack: Gong and Intercom for sources, Claude API for extraction (via Dust if preferred), n8n for orchestration, Slack for delivery, Notion for the archived brief, Linear for downstream tickets. The prototype is a small layer of code that owns extraction prompts, validation logic, and trend computation.</p>
+  <p><strong>The trust layer is the point.</strong> Modern LLMs extract themes from transcripts well. What they don't do reliably is signal when they're wrong. Quote grounding, confidence-based routing, and a review queue are what make this credible to a PM who has to act on the output.</p>
+  <p><strong>One schema, source-adaptive context.</strong> A 47-minute Gong discovery call and a 4-message Intercom chat flow through the same prompt and produce the same schema. Source-specific guidance is injected as a small <code>SOURCE_GUIDANCE</code> block that primes the model on what density of signal to expect. This avoids prompt forking.</p>
+  <p><strong>Delivery is push-first.</strong> Slack is where the team already works; alerts and the weekly brief arrive there. The dashboard exists for investigation when a signal needs digging into.</p>
+</div>
+
+</body>
+</html>
